@@ -6,7 +6,7 @@ public class MortgageCalculator {
     public final static byte MONTH_IN_YEAR = 12;
     public final static byte PERCENT = 100;
 
-    public MortgageCalculator(credit, yearlyPercentageRate, years) {
+    public MortgageCalculator(int credit, float yearlyPercentageRate, int years) {
         this.credit = credit;
         this.yearlyPercentageRate = yearlyPercentageRate;
         this.years = years;
